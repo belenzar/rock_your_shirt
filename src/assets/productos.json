@@ -1,0 +1,52 @@
+{
+    "products": [
+        {
+            "nombre": "Remera Rammstein",
+            "descripcion": "Remera Rammstein 100% algodón - Sehnsucht ",
+            "avatar": "https://http2.mlstatic.com/D_NQ_NP_2X_621452-MLA78591668466_082024-F.webp",
+            "precio": "1490.95",
+            "categoria": "industrial",
+            "id": "1"
+        },
+        {
+            "nombre": "Remera SOAD",
+            "descripcion": "Remera SOAD 100% algodón - Mesmerize",
+            "avatar": "https://http2.mlstatic.com/D_NQ_NP_2X_982207-MLA83860454986_042025-F.webp",
+            "precio": "12335.29",
+            "categoria": "alternativo",
+            "id": "2"
+        },
+        {
+            "nombre": "Remera SUMO",
+            "descripcion": "Remera SUMO 100% algodón",
+            "avatar": "https://http2.mlstatic.com/D_NQ_NP_2X_748147-MLA82919082950_032025-F.webp",
+            "precio": "12386.99",
+            "categoria": "nacional",
+            "id": "3"
+        },
+        {
+            "nombre": "Remera BLS",
+            "descripcion": "Remera BLS 100% algodón",
+            "avatar": "https://http2.mlstatic.com/D_NQ_NP_2X_732157-MLA49141044151_022022-F.webp",
+            "precio": "12311.85",
+            "categoria": "rock",
+            "id": "4"
+        },
+        {
+            "nombre": "Remera Tool",
+            "descripcion": "Remera Tool 100% algodón",
+            "avatar": "https://http2.mlstatic.com/D_NQ_NP_2X_965937-MLA49160417485_022022-F.webp",
+            "precio": "12556.95",
+            "categoria": "progresivo",
+            "id": "5"
+        },
+        {
+            "nombre": "Remera Faith No More",
+            "descripcion": "Remera FNM 100% algodón",
+            "avatar": "https://http2.mlstatic.com/D_NQ_NP_2X_951607-MLA77014052422_062024-F.webp",
+            "precio": "12556.95",
+            "categoria": "progresivo",
+            "id": "6"
+        }
+    ]
+}

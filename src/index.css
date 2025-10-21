@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=Modak&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: wheat;
+}
+
+h1,
+h2,
+h3 {
+  text-align: center;
+  font-family: "Modak", system-ui;
+  font-weight: 200;
+  font-style: normal;
+  margin-top: 20px;
+  color: #9d98ca;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+p {
+  font-family: "Roboto", sans-serif;
+  text-align: center;
+  margin-top: 20px;
+  font-size: 18px;
+  color: #9d98ca;
+}
+
+span {
+  font-family: "Roboto", sans-serif;
+  font-style: italic;
+  font-weight: bold;
+  color: rgb(75, 23, 152);
+  text-align: center;
+}
+
+.logo {
+  background-image: url("./assets/logo.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 60px;
+  height: 60px;
+  font-size: 0;
+}
+
+li {
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  font-size: 18px;
+  margin: 10px;
+}
+
+button.btn {
+  background-color: #141320;
+  font-family: "Roboto", sans-serif;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  margin: auto;
+}
+
+button.btn:hover {
+  background-color: #363357;
+  color: white;
+}
+
+.navbar {
+  background-color: #141320;
+  height: 90px;
+}
+
+a.nav-link {
+  color: #efeef7;
+}
+
+.nav-link:hover {
+  color: #7d74dd;
+}
+
+ul .nav-link.active {
+  color: #9d98ca;
+}
+
+nav .nav-link.active {
+  color: #9d98ca !important;
+}
+
+.card-img-fixed {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  padding: 5px;
+}
+
+.grid-container {
+  display: grid; 
+  grid-auto-columns: 1fr 1fr; 
+  grid-template-columns: 1fr 1fr 1fr; 
+  grid-template-rows: 1fr 1fr; 
+  gap: 8px 8px; 
+  grid-template-areas: 
+    ". . ."
+    ". . ."; 
+}
+
+Footer {
+  background-color: rgba(24, 1, 63, 0.447);
+  color: white;
+}
+
+Footer p{
+  color: white;
+}
